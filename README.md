@@ -2,11 +2,14 @@
 
 一次默写常常需要两个人，一个人念题，一个人作答。但熟悉所学语言、又有空陪练的人，并不总在身边。智声默学让学生和成年人都能用自己的词表独立练习。应用负责朗读，学习者自己决定每条留多久、重复几次，以及按什么顺序复习。
 
-<img src="docs/images/main-window.png" alt="Windows 版默写助手界面，包含默写清单、语言和循环设置" width="360">
+## 直接下载
 
-## 试用与平台要求
+- [下载 macOS 版](https://github.com/XiongShark/dictation-assistant/releases/download/preview-1/dictation-assistant-macos.zip) · macOS 13 及以上，支持 Apple 芯片和 Intel 芯片
+- [下载 Windows 版](https://github.com/XiongShark/dictation-assistant/releases/download/preview-1/dictation-assistant-windows.zip) · Windows 11，**实机待验证**
 
-本地审阅版的试用包在 `dist/`。发布后可在 GitHub 的 Releases 页面下载。
+<img src="docs/images/macos-main-window.jpg" alt="macOS 版默写助手，已载入英语示例词表，右侧可设置朗读语言和循环方式" width="700">
+
+## 开始练习
 
 - **Windows 11**。解压 `dictation-assistant-windows.zip` 后双击「默写助手.exe」。点击「文件导入」，打开随包提供的 `examples/english.txt`，选择「英语」后点击「开始」。Windows 11 自带所需的 .NET Framework 运行环境。[Microsoft 运行环境说明](https://learn.microsoft.com/zh-cn/dotnet/framework/install/on-windows-and-server)
 - **macOS 13 及以上**。解压 `dictation-assistant-macos.zip` 后打开「默写助手.app」。在「示例词表」中选择「英语」，点击「开始朗读」。试用包同时支持 Apple 芯片和 Intel 芯片。
