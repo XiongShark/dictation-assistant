@@ -1,0 +1,55 @@
+name: Windows build and release
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: microsoft/setup-msbuild@v3
+
+      - name: Build Release configuration
+        shell: pwsh
+        run: msbuild 'src/默写助手.sln' -restore -p:Configuration=Release -p:DebugType=None -p:DebugSymbols=false
+
+      - name: Package the Windows app
+        shell: pwsh
+        run: python -X utf8 scripts/package_windows.py "$env:RUNNER_TEMP"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          path: ${{ runner.temp }}/dictation-assistant-windows.zip
+          archive: false
+          if-no-files-found: error
+
+  release:
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dictation-assistant-windows.zip
+          skip-decompress: true
+
+      - name: Publish the Windows download
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dictation-assistant-windows.zip \
+            --verify-tag --title "$GITHUB_REF_NAME" \
+            --notes '下载 Windows 压缩包，解压后双击「默写助手.exe」。'
