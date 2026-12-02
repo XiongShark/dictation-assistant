@@ -1,13 +1,17 @@
 # 智声默学 · 默写助手
 
-一次默写常常需要两个人，一个人念题，一个人作答。但熟悉所学语言、又有空陪练的人，并不总在身边。智声默学让学生和成年人都能用自己的词表独立练习。应用负责朗读，学习者自己决定每条留多久、重复几次，以及按什么顺序复习。
+「能帮我念一下这几个单词吗？」
+
+有时家长还没下班，有时身边就没有人能陪着练。两个人好不容易坐下来，可能一个还没写完，另一个已经念到下一题了。遇上家里没人会念的外语单词，还得先去查发音。
+
+我做智声默学，就是想让一个人也能开始练习。打开自己的词表，听着写。没听清就再听一遍，没写完就多留几秒。孩子可以自己练明天要默写的词，大人自学外语时，也能用它练刚学的生词。
 
 ## 直接下载
 
 - [下载 macOS 版](https://github.com/XiongShark/dictation-assistant/releases/download/preview-1/dictation-assistant-macos.zip) · macOS 13 及以上，支持 Apple 芯片和 Intel 芯片
 - [下载 Windows 版](https://github.com/XiongShark/dictation-assistant/releases/download/preview-1/dictation-assistant-windows.zip) · Windows 11，**实机待验证**
 
-<img src="docs/images/macos-main-window.jpg" alt="macOS 版默写助手，已载入英语示例词表，右侧可设置朗读语言和循环方式" width="700">
+<img src="docs/images/macos-main-window.png" alt="macOS 版默写助手，已载入英语示例词表，右侧可设置朗读语言和循环方式" width="700">
 
 ## 开始练习
 
