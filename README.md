@@ -11,7 +11,7 @@
 ## 直接下载
 
 - [下载 macOS 版](https://github.com/XiongShark/dictation-assistant/releases/download/preview-1/dictation-assistant-macos.zip) · macOS 13 及以上，支持 Apple 芯片和 Intel 芯片
-- [下载 Windows 版](https://github.com/XiongShark/dictation-assistant/releases/download/preview-1/dictation-assistant-windows.zip) · Windows 11，**实机待验证**
+- [下载 Windows 版](https://github.com/XiongShark/dictation-assistant/releases/download/preview-1/dictation-assistant-windows.zip) · Windows 11
 
 <img src="docs/images/macos-main-window.png" alt="macOS 版默写助手，已载入英语示例词表，右侧可设置朗读语言和循环方式" width="700">
 
